@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Talk</title>
+
+ 
+    <link rel="icon" href="../Images/CalmChat logo.png">
+
+    <script
+      src="https://kit.fontawesome.com/1b2b6a64da.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../otherStylesheet/common.css">
+    <link rel="stylesheet" href="../public/anon-chat.css">
+
+</head>
+<body>
+
+    <!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+    +++++++++++                   HEADER                         +++++++++++ 
+    ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+
+    <a id="HOME"></a>
+    <div class="main">
+
+    <div class="header">
+
+      <div class="logo-cantainer">
+        <h2 class="logo">CalmChat.</h2>
+      </div>
+
+      <div class="nav-and-btn-cont">
+        <div class="nav-list-cont">
+          <ul class="nav-ul">
+            <li><a href="../index.html">HOME</a></li>
+            <li><a href="../otherHTML/find-therapist.html">GET PROFFESIONAL HELP</a></li>
+            <li><a href="#FOOTER">CONTACT</a></li>
+          </ul>
+        </div> 
+      </div>
+    
+    </div>
+
+<!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+    +++                   SafeTalk Chat Section                         +++
+    ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+    <div class="safeTalk-container">
+        <div class="nickname-setup" id="nickname-setup">
+          <h2>Welcome to SafeTalk 🕊️</h2>
+          <div class="nickname-form">
+            <input type="text" id="nickname-input" placeholder="Enter a nickname to join anonymously" />
+            <button id="join-btn">Join Chat</button>
+          </div>
+        </div>
+      
+        <div class="chatroom hidden" id="chatroom">
+          <div class="chat-header">
+            <h3>🗨️ SafeTalk Group Chat</h3>
+            <button id="leave-btn">Exit</button>
+          </div>
+      
+          <div class="chat-box" id="chat-box">
+            <!-- Messages will appear here -->
+          </div>
+      
+          <div class="message-input-area">
+            <input type="text" id="message-input" placeholder="Type your message..." />
+            <button id="send-btn">Send</button>
+          </div>
+        </div>
+      </div>
+      
+
+
+    <!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+    +++++++++++                   FOOTER                         +++++++++++ 
+    ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+    <footer id="FOOTER">
+      <div class="footer-container">
+        <div class="footer-col brand">
+          <h2>CalmChat.</h2>
+          <p>A place to feel better. Helping you find clarity, comfort, and calm—one step at a time.</p>
+        </div>
+    
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html"><i class="fas fa-house"></i> Home</a></li>
+            <li><a href="#"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="#"><i class="fas fa-hands-helping"></i> Support</a></li>
+            <li><a href="#"><i class="fas fa-envelope"></i> Contact</a></li>
+          </ul>
+        </div>
+    
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li>
+              <a href="https://www.instagram.com/ayushthakur.13/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/ayush-pratap-singh-8b8958284/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </li>
+            <li>
+              <a href="https://github.com/ayushthakur13" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    
+      <div class="footer-bottom">
+        <p>&copy; 2025 CalmChat. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+    <script src="../public/anon-chat.js"></script>
+
+
+</body>
+</html>

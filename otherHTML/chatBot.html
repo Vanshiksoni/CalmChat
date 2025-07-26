@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalmAI</title>
+
+ 
+    <link rel="icon" href="../Images/CalmChat logo.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <link rel="stylesheet" href="../otherStylesheet/common.css">
+    <link rel="stylesheet" href="../otherStylesheet/chatBot.css">
+
+</head>
+<body>
+
+
+  <a id="HOME"></a>
+    <!-- +++ HEADER +++ -->
+
+    <div class="header">
+
+      <div class="logo-cantainer">
+        <h2 class="logo">CalmChat.</h2>
+      </div>
+
+      <div class="nav-and-btn-cont">
+        <div class="nav-list-cont">
+          <ul class="nav-ul">
+            <li><a href="../index.html">HOME</a></li>
+            <li><a href="find-therapist.html">GET PROFFESIONAL HELP</a></li>
+            <li><a href="#FOOTER">CONTACT</a></li>
+          </ul>
+        </div> 
+      </div>
+    
+    </div>
+
+
+
+    <!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+    +++++++++++                   CHAT-BOT                        ++++++++++
+    ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+
+    <!-- <div class="back-to-home">
+       <a href="../index.html"> <h1><i class="fas fa-long-arrow-alt-right back-to-home-arrow"></i></h1></a>
+    </div> -->
+
+
+    <div class="whole-bot-cont">
+
+
+
+        <div class="the-head">
+            <p>Talk to CalmAI — your listening companion</p>
+        </div>
+
+
+        <div class="bot-cont">
+
+            <div class="chat-window">
+                <div class="chat-header">
+                    <p>Welcome to CalmAI 🤖</p>
+                </div>
+        
+                <div class="chat-history" id="chat-history">
+                    <!-- Example messages -->
+                    <div class="message bot">Hi there! I'm CalmAI. How can I support you today?</div>
+                    <!-- <div class="message user">I'm feeling kinda stressed out...</div> -->
+                </div>
+        
+                <div class="chat-input-area">
+                    <input type="text" placeholder="Type your message..." id="user-input" />
+                    <button id="send-btn">Send</button>
+                </div>
+            </div>
+        
+            <!-- <p class="listening-text">Listening...</p>
+            <p class="user-speech"></p> -->
+        
+        </div>
+        
+
+    </div>
+
+
+    <!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+    +++++++++++                   FOOTER                         +++++++++++ 
+    ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+    <footer id="FOOTER">
+      <div class="footer-container">
+        <div class="footer-col brand">
+          <h2>CalmChat.</h2>
+          <p>A place to feel better. Helping you find clarity, comfort, and calm—one step at a time.</p>
+        </div>
+    
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html"><i class="fas fa-house"></i> Home</a></li>
+            <li><a href="#SECTION_2"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="#SUPPORT"><i class="fas fa-hands-helping"></i> Support</a></li>
+            <li><a href="#CONTACT"><i class="fas fa-envelope"></i> Contact</a></li>
+          </ul>
+        </div>
+    
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/ayushthakur.13/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+            <li><a href="https://www.linkedin.com/in/ayush-pratap-singh-8b8958284/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+            <li><a href="https://github.com/ayushthakur13" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    
+      <div class="footer-bottom">
+        <p>&copy; 2025 CalmChat. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="../library/p5.speech.js"></script>
+    
+    <script src="https://unpkg.com/rivescript@latest/dist/rivescript.min.js"></script>
+
+    <script src="../otherJS/chatBot.js"></script>
+
+
+</body>
+</html>

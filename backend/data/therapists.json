@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Neha Sharma",
+    "specialization": "Anxiety, Depression",
+    "location": "Delhi, India",
+    "consultationType": "Online",
+    "languages": ["English", "Hindi"],
+    "rating": 4.8,
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Rahul Mehta",
+    "specialization": "Youth Therapy, Relationships",
+    "location": "Mumbai, India",
+    "consultationType": "In-Person",
+    "languages": ["Hindi"],
+    "rating": 4.6,
+    "available": false
+  }
+]
